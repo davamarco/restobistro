@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://restobistro.github.io/sitemap.xml
