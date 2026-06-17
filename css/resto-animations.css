@@ -392,6 +392,51 @@ h4 {
 }
 
 /* ===================================================
+   16. FOOTER DEVELOPER CREDIT
+   =================================================== */
+.footer-bottom-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 18px;
+}
+
+.footer-dev-credit {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.45);
+  font-style: italic;
+  font-weight: 300;
+}
+
+.footer-dev-name {
+  font-family: 'Geist', 'Plus Jakarta Sans', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--secondary-color);
+  transition: color 0.25s ease, letter-spacing 0.3s ease;
+}
+
+.footer-dev-name:hover {
+  color: #ffffff;
+  letter-spacing: 0.18em;
+}
+
+@media screen and (max-width: 575px) {
+  .footer-bottom-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+
+/* ===================================================
    PREFERS-REDUCED-MOTION — hard disable
    =================================================== */
 @media (prefers-reduced-motion: reduce) {
