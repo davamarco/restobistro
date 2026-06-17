@@ -415,17 +415,43 @@ h4 {
 .footer-dev-name {
   font-family: 'Geist', 'Plus Jakarta Sans', sans-serif;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 900;
   font-size: 13px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--secondary-color);
-  transition: color 0.25s ease, letter-spacing 0.3s ease;
+  color: #ffffff;
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+  /* subtle glow so it pops on the dark footer */
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.35);
+  transition: letter-spacing 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              text-shadow 0.35s ease;
+}
+
+/* animated underline sweep */
+.footer-dev-name::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--secondary-color), #ffffff);
+  border-radius: 1px;
+  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .footer-dev-name:hover {
   color: #ffffff;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.26em;
+  text-shadow: 0 0 28px rgba(255, 255, 255, 0.7),
+               0 0 8px rgba(221, 161, 94, 0.5);
+  text-decoration: none;
+}
+
+.footer-dev-name:hover::after {
+  width: 100%;
 }
 
 @media screen and (max-width: 575px) {
